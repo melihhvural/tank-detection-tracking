@@ -1,0 +1,13 @@
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 1
+names: ['tank']
+
+roboflow:
+  workspace: tank-project
+  project: tank-detection-using-yolo
+  version: 8
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/tank-project/tank-detection-using-yolo/dataset/8
